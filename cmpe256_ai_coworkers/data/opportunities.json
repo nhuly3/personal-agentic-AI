@@ -1,0 +1,5 @@
+[
+  {"title": "ML/data engineering internship", "organization": "Demonstration employer", "type": "internship", "skills": ["Python", "SQL", "machine learning", "data engineering", "testing", "cloud"], "description": "Build reliable data pipelines and train evaluated models."},
+  {"title": "AI engineering research assistant", "organization": "Demonstration lab", "type": "research", "skills": ["Python", "machine learning", "agents", "evaluation", "research writing"], "description": "Prototype and evaluate agentic machine-learning systems."},
+  {"title": "Data product micro-startup", "organization": "Entrepreneurial project", "type": "venture", "skills": ["Python", "SQL", "cloud", "product thinking", "communication"], "description": "Launch a small data product with measurable user value."}
+]
